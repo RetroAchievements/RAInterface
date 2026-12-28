@@ -869,7 +869,7 @@ static std::wstring GetStatusCodeText(unsigned int nStatusCode)
         }
     }
 
-    if (pMessage)
+    if (pMessage && *pMessage)
     {
         sMessage = szMessageBuffer;
 
